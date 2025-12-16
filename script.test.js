@@ -1,9 +1,13 @@
+/*
 const testedFunctions = require("./script.js");
 const capitalize = testedFunctions.capitalize;
 const reverseString = testedFunctions.reverseString;
 const calculator = testedFunctions.calculator;
 const ceasarCipher = testedFunctions.ceasarCipher;
 const analyzeArray = testedFunctions.analyzeArray;
+*/
+
+import { capitalize, reverseString, calculator, ceasarCipher, analyzeArray } from "./script.js";
 
 test("Capitalize first character", () => {
   expect(capitalize("some word")).toBe("Some word");

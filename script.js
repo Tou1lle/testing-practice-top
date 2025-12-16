@@ -68,6 +68,7 @@ const analyzeArray = (arr) => {
   }
 }
 
+/*
 module.exports = {
   capitalize,
   reverseString,
@@ -75,3 +76,11 @@ module.exports = {
   ceasarCipher,
   analyzeArray
 }
+*/
+
+export { capitalize, 
+         reverseString,
+         calculator,
+         ceasarCipher,
+         analyzeArray
+        }
